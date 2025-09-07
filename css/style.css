@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+#about h2{
+    text-align: center;
+    margin-top: 10px;
+    text-transform: capitalize;
+
+}
+#about ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    font-size: 25px;
+    margin-top: 20px;
+}
+#about p{
+    margin-top: 20px;
+    padding-left: 20px;
+    width: 80%;
+}
+
+footer .container{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: rgb(222, 223, 224);
+    margin-top: 20px;
+}
+footer span{
+    padding: 10px;
+}
+footer span:hover{
+    color: brown;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>book store</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <div class="bg-secondary rounded-3 mt-5 p-4">
+        <div class="mb-3">
+            <label for="bookname" class="form-label d-flex justify-content-center">site name</label>
+            <input type="text" class="form-control" id="bookname" aria-describedby="emailHelp" placeholder="Bookmark Name">
+            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+        </div>
+        <div class="mb-3">
+            <label for="booklink" class="form-label d-flex justify-content-center">site URL</label>
+            <input type="url" class="form-control" id="booklink" placeholder="Website URL">
+        </div>
+        <div>
+        <input type="text" class="form-control" id="search" placeholder="search by bookmark name">
+        </div>
+        <button type="submit" class="btn btn-primary mt-3" id="add">add</button>
+    </div>
+    <table class="table">
+        <tr>
+            <th scope="col">bookname</th>
+            <th scope="col">Website URL</th>
+            <th scope="col">update</th>
+            <th scope="col">delete</th>
+        </tr>
+        <tbody id="tbody">
+
+        </tbody>
+    </table>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
